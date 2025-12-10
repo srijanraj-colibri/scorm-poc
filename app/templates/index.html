@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>SCORM Package Builder</title>
+
+    <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>SCORM Package Builder</h1>
+        <p class="subtitle">
+            Upload a course ZIP and generate a SCORM-compliant package.
+        </p>
+
+        <div class="card">
+            <form id="upload-form">
+                <label class="label">Course ZIP file</label>
+                <input class="file-input" id="course-zip" type="file" accept=".zip" required>
+
+                <button id="build-btn" type="submit" class="btn-primary">
+                    Build SCORM Package
+                </button>
+
+                <div id="loader" class="loader hidden"></div>
+
+                <button id="download-btn" type="button" class="btn-secondary hidden">
+                    Download SCORM
+                </button>
+
+                <p id="status" class="status"></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="/static/js/upload.js"></script>
+</body>
+</html>

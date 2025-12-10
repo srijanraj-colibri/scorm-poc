@@ -1,0 +1,46 @@
+{
+    "id": "m1",
+    "title": "Module 1: Foundations of Soft Skills",
+    "durationEstimate": "1-1.5 hours",
+    "overview": "This module defines soft skills, explains why they matter, and helps learners reflect on their current strengths and gaps.",
+    "source": "Internal",
+    "lessons": [
+      {
+        "id": "m1_l1",
+        "title": "What Are Soft Skills?",
+        "durationEstimate": "20-25 minutes",
+        "source": "Internal",
+        "content": [
+          {
+            "type": "text",
+            "html": "<h2>What Are Soft Skills?</h2><p><strong>Soft skills</strong> are the personal and interpersonal abilities that shape how we work with others. Unlike technical skills, they are not tied to a specific tool or programming language. Instead, they influence how we communicate, solve problems, handle stress, and build relationships.</p><p>Examples of soft skills include:</p><ul><li>Communication (verbal, written, and non-verbal)</li><li>Teamwork and collaboration</li><li>Emotional intelligence (self-awareness and empathy)</li><li>Problem solving and critical thinking</li><li>Adaptability and openness to change</li><li>Time management and reliability</li></ul><p>Soft skills are sometimes called <em>power skills</em> because they often determine whether technical skills are applied effectively or not.</p>"
+          }
+        ]
+      },
+      {
+        "id": "m1_l2",
+        "title": "Why Soft Skills Matter at Work",
+        "durationEstimate": "25-30 minutes",
+        "source": "Internal",
+        "content": [
+          {
+            "type": "text",
+            "html": "<h2>Why Soft Skills Matter at Work</h2><p>In modern organizations, very few roles are fully isolated. Most work relies on coordination with colleagues, customers, vendors, or stakeholders across teams and time zones. Strong soft skills help you:</p><ul><li><strong>Build trust</strong> so others feel safe sharing information and risks.</li><li><strong>Reduce friction</strong> by resolving misunderstandings early.</li><li><strong>Influence decisions</strong> without relying solely on authority or job title.</li><li><strong>Handle change</strong> by staying open, curious, and solution-focused.</li></ul><p>From a career perspective, soft skills often become more important as responsibilities grow. Promotions into senior roles usually depend not only on what you can do, but on <em>how well you work with others</em> and <em>how you help them succeed</em>.</p><p>Soft skills can be trained. Like any skill, they improve with deliberate practice, feedback, and reflection.</p>"
+          }
+        ]
+      },
+      {
+        "id": "m1_l3",
+        "title": "Assessing Your Current Soft Skills",
+        "durationEstimate": "20-25 minutes",
+        "source": "Internal",
+        "content": [
+          {
+            "type": "text",
+            "html": "<h2>Assessing Your Current Soft Skills</h2><p>Before improving soft skills, it helps to understand your starting point. Some skills may already be strong; others may need more attention in your daily work.</p><p>Reflect on the questions below and answer honestly for yourself:</p><ul><li>How comfortable am I speaking in meetings or giving updates?</li><li>Do I listen fully before responding, or do I often interrupt?</li><li>How do I react when I disagree with someone at work?</li><li>When I receive feedback, do I defend myself, or do I try to understand the other perspective?</li><li>How well do I manage my time and commitments?</li></ul><p>It can be helpful to write down your answers and note 1-2 areas you would like to improve the most during this course. You may revisit these notes at the end to see what has changed.</p>"
+          }
+        ]
+      }
+    ]
+  }
+  

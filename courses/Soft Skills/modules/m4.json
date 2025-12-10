@@ -1,0 +1,58 @@
+{
+    "id": "m4",
+    "title": "Module 4: Conflict Management & Difficult Conversations",
+    "durationEstimate": "1–1.5 hours",
+    "overview": "This module helps learners identify sources of workplace conflict, navigate emotional triggers, and approach difficult conversations with clarity and confidence.",
+    "source": "Internal",
+    "lessons": [
+      {
+        "id": "m4_l1",
+        "title": "Understanding Workplace Conflict",
+        "durationEstimate": "20–25 minutes",
+        "source": "Internal",
+        "content": [
+          {
+            "type": "text",
+            "html": "<h2>Understanding Workplace Conflict</h2><p>Conflict is a natural and even healthy part of working with others. It becomes unproductive only when ignored or handled poorly. Conflict usually arises from differences in goals, expectations, working styles, or interpretations of the same situation.</p><p>Common sources of workplace conflict include:</p><ul><li><strong>Mismatched expectations</strong> about timelines or ownership.</li><li><strong>Communication gaps</strong> or assumptions that go unspoken.</li><li><strong>Limited resources</strong> where teams compete for time, budget, or attention.</li><li><strong>Different working styles</strong> (detail-oriented vs. big-picture thinkers).</li><li><strong>Stress or workload pressure</strong> that amplifies emotional reactions.</li></ul><p>Recognizing these patterns early helps prevent misunderstandings from turning into long-term relationship friction. Conflict becomes easier to navigate when viewed as a signal that something needs clarification or alignment.</p>"
+          }
+        ]
+      },
+      {
+        "id": "m4_l2",
+        "title": "Staying Calm and Managing Emotional Triggers",
+        "durationEstimate": "20–25 minutes",
+        "source": "Internal",
+        "content": [
+          {
+            "type": "text",
+            "html": "<h2>Staying Calm and Managing Emotional Triggers</h2><p>Difficult conversations often become harder because of emotional reactions, not because of the topic itself. When triggered, people may become defensive, withdrawn, or overly assertive. Learning to regulate your internal state helps you stay grounded and constructive.</p><p>Useful techniques include:</p><ul><li><strong>Pause before reacting</strong> — take 3 seconds before answering in tense moments.</li><li><strong>Label your emotions</strong> — identifying what you feel reduces its intensity (e.g., “I’m getting frustrated because…”).</li><li><strong>Breathing techniques</strong> — slow breathing decreases the stress response.</li><li><strong>Focus on intentions</strong> — remind yourself that most colleagues are trying to do good work, even when disagreements arise.</li></ul><p>Emotional triggers often reveal underlying values or concerns. Reflecting on what specifically bothered you can help uncover the root issue behind the conflict.</p>"
+          }
+        ]
+      },
+      {
+        "id": "m4_l3",
+        "title": "Having Difficult Conversations with Confidence",
+        "durationEstimate": "25–30 minutes",
+        "source": "Internal",
+        "content": [
+          {
+            "type": "text",
+            "html": "<h2>Having Difficult Conversations with Confidence</h2><p>Difficult conversations can feel risky, but avoiding them usually makes the issue bigger. A direct, respectful conversation often restores alignment faster and improves working relationships.</p><p>A simple structure for approaching difficult conversations:</p><ul><li><strong>1. Prepare</strong>: Clarify the purpose of the conversation and what outcome you hope for. Identify the facts, not assumptions.</li><li><strong>2. Describe the situation</strong>: Share what you observed without exaggeration or judgment.</li><li><strong>3. State the impact</strong>: Explain how the issue affects work, timelines, or collaboration.</li><li><strong>4. Invite their perspective</strong>: Ask how they see the situation and what constraints or concerns they have.</li><li><strong>5. Co-create a solution</strong>: Agree on next steps and how both sides will follow through.</li></ul><p>Example:</p><p>“In the last two project meetings, I noticed you joined late and missed key updates. When this happens, decisions take longer because we need to repeat information. Is there something about the schedule that we can adjust?”</p><p>This approach focuses on behavior and shared goals rather than blame, making the conversation more productive for everyone involved.</p>"
+          }
+        ]
+      },
+      {
+        "id": "m4_l4",
+        "title": "Resolving Conflict Through Collaboration",
+        "durationEstimate": "20–25 minutes",
+        "source": "Internal",
+        "content": [
+          {
+            "type": "text",
+            "html": "<h2>Resolving Conflict Through Collaboration</h2><p>Not all conflict needs a formal conversation. Many disagreements can be resolved by clarifying expectations, aligning timelines, or acknowledging different perspectives.</p><p>Effective conflict resolution includes:</p><ul><li><strong>Listening deeply</strong> before forming judgments.</li><li><strong>Finding shared interests</strong> — what do both people ultimately want?</li><li><strong>Brainstorming options</strong> that satisfy everyone’s core needs.</li><li><strong>Agreeing on roles</strong> and timelines to prevent future misunderstandings.</li><li><strong>Documenting agreements</strong> to maintain alignment.</li></ul><p>Conflict should not be about winning or losing. The best outcomes come from collaborative problem solving, where both sides feel heard and the relationship is strengthened.</p>"
+          }
+        ]
+      }
+    ]
+  }
+  

@@ -1,0 +1,36 @@
+{
+    "id": "soft-skills-workplace-success-2025",
+    "title": "Soft Skills for Workplace Success 2025",
+    "description": "A practical course to build core soft skills such as communication, collaboration, emotional intelligence, and feedback in modern workplaces.",
+    "overview": "This course helps professionals at any level strengthen their soft skills so they can collaborate better, handle conflict constructively, and communicate clearly with colleagues, managers, and customers.",
+    "level": "Beginner–Intermediate",
+    "estimatedDuration": "4–5 hours",
+    "targetAudience": "Individual contributors, team leads, and early-career professionals who want to improve how they work with others.",
+    "modules": [
+      {
+        "id": "m1",
+        "title": "Module 1: Foundations of Soft Skills",
+        "estimate_time": "1–1.5 hours",
+        "file": "modules/m1.json"
+      },
+      {
+        "id": "m2",
+        "title": "Module 2: Communication & Collaboration",
+        "estimate_time": "1.5–2 hours",
+        "file": "modules/m2.json"
+      },
+      {
+        "id": "m3",
+        "title": "Module 3: Emotional Intelligence, Feedback & Growth",
+        "estimate_time": "1.5 hours",
+        "file": "modules/m3.json"
+      },
+      {
+        "id": "m4",
+        "title": "Module 4: Conflict Management & Difficult Conversations",
+        "estimate_time": "1–1.5 hours",
+        "file": "modules/m4.json"
+      }
+    ]
+  }
+  

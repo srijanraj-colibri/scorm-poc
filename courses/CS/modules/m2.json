@@ -1,0 +1,82 @@
+{
+  "id": "m2",
+  "title": "Module 2: Common Cyber Threats",
+  "durationEstimate": "2–2.5 hours",
+  "overview": "This module explains how common attacks work in practice: malware, phishing, social engineering and basic network / web attacks.",
+  "source": "Internal",
+  "lessons": [
+    {
+      "id": "m2_l1",
+      "title": "Malware: Viruses, Ransomware and More",
+      "durationEstimate": "30–35 minutes",
+      "source": "Internal",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p><strong>Malware</strong> (malicious software) is any software intentionally designed to cause harm. Common categories include:</p><ul><li><strong>Viruses</strong> – Attach to legitimate programs and replicate when that program runs.</li><li><strong>Worms</strong> – Spread automatically across systems and networks without user action.</li><li><strong>Trojans</strong> – Appear to be useful software, but perform hidden malicious actions.</li><li><strong>Ransomware</strong> – Encrypts files or systems and demands payment to restore access.</li><li><strong>Spyware</strong> – Collects information about a user without their knowledge.</li></ul>"
+        },
+        {
+          "type": "image",
+          "src": "images/malware-types.png",
+          "alt": "Diagram showing different types of malware and their goals",
+          "caption": "Different malware families, but a similar goal: gain a foothold and make money or cause damage."
+        },
+        {
+          "type": "text",
+          "html": "<p>Modern malware is often part of a larger <em>attack chain</em>: initial infection (phishing attachment, drive-by download), execution, persistence, privilege escalation and data exfiltration.</p>"
+        }
+      ]
+    },
+    {
+      "id": "m2_l2",
+      "title": "Phishing and Social Engineering",
+      "durationEstimate": "35–40 minutes",
+      "source": "Internal",
+      "content": [
+        {
+          "type": "video",
+          "src": "videos/welcome.mp4",
+          "width": 720,
+          "height": 405,
+          "caption": "Walkthrough of a realistic phishing email and what to look for"
+        },
+        {
+          "type": "text",
+          "html": "<p><strong>Phishing</strong> is the use of deceptive messages (usually email, SMS or chat) to trick people into revealing information or performing risky actions.</p><p>Typical goals:</p><ul><li>Steal login credentials for email, VPN or critical apps.</li><li>Convince users to run malicious attachments or visit fake websites.</li><li>Impersonate executives or vendors to request fake payments (business email compromise).</li></ul>"
+        },
+        {
+          "type": "image",
+          "src": "images/phishing-email-example.png",
+          "alt": "Example of a phishing email with suspicious indicators",
+          "caption": "Example phishing email. Notice the generic greeting, urgent tone and suspicious link destination."
+        },
+        {
+          "type": "text",
+          "html": "<p><strong>Social engineering</strong> extends beyond email and can use phone calls, messaging apps or even in-person approaches. The attacker exploits human psychology – curiosity, fear, urgency or respect for authority.</p><p>Red flags to watch for:</p><ul><li>Urgent requests that bypass normal process.</li><li>Requests for passwords, OTP codes or sensitive data.</li><li>Sender addresses or URLs that do not match the real organization.</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "m2_l3",
+      "title": "Network & Web Attacks (High Level)",
+      "durationEstimate": "30–35 minutes",
+      "source": "Internal",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>Many attacks target the way systems talk to each other over networks and the web. At a high level, you should be aware of:</p><ul><li><strong>Brute force & credential stuffing</strong> – Repeated login attempts using leaked or guessed passwords.</li><li><strong>Man-in-the-middle (MitM)</strong> – Intercepting traffic between a user and a service on insecure networks.</li><li><strong>Web application attacks</strong> – Exploiting flaws in web apps, such as SQL injection or cross-site scripting (XSS).</li></ul>"
+        },
+        {
+          "type": "image",
+          "src": "images/attack-path-diagram.jpg",
+          "alt": "Diagram of a typical attack path from phishing to internal network compromise",
+          "caption": "Example attack path: phishing → compromised endpoint → lateral movement → domain admin → data theft or ransomware."
+        },
+        {
+          "type": "text",
+          "html": "<p>As an end-user you may not configure firewalls or write code, but your behavior can reduce risk:</p><ul><li>Use VPN on untrusted networks.</li><li>Only log in to sensitive systems over HTTPS (lock icon in browser).</li><li>Report unusual application behavior or warnings to IT instead of bypassing them.</li></ul>"
+        }
+      ]
+    }
+  ]
+}

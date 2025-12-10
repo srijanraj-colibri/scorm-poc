@@ -1,0 +1,46 @@
+{
+    "id": "m2",
+    "title": "Module 2: Communication & Collaboration",
+    "durationEstimate": "1.5–2 hours",
+    "overview": "This module focuses on everyday communication skills and practical techniques for working effectively with others.",
+    "source": "Internal",
+    "lessons": [
+      {
+        "id": "m2_l1",
+        "title": "Clear and Concise Communication",
+        "durationEstimate": "25–30 minutes",
+        "source": "Internal",
+        "content": [
+          {
+            "type": "text",
+            "html": "<h2>Clear and Concise Communication</h2><p>Clear communication reduces confusion and saves time. Whether you are writing an email, sending a chat message, or speaking in a meeting, aim to make your message easy to understand.</p><p>Good communication usually includes:</p><ul><li><strong>Purpose</strong>: State why you are writing or speaking (e.g. “I’m sharing an update on…” or “I need your decision on…”).</li><li><strong>Key message first</strong>: Put the most important information at the top instead of hiding it in the middle.</li><li><strong>Concrete details</strong>: Replace vague language with specific facts, timeframes, or examples.</li><li><strong>Next steps</strong>: Make it clear what you need from the other person, if anything.</li></ul><p>Before sending a message, ask yourself: <em>Could someone unfamiliar with my context still understand what I mean?</em> If the answer is no, add more clarity.</p>"
+          }
+        ]
+      },
+      {
+        "id": "m2_l2",
+        "title": "Active Listening and Asking Better Questions",
+        "durationEstimate": "25–30 minutes",
+        "source": "Internal",
+        "content": [
+          {
+            "type": "text",
+            "html": "<h2>Active Listening and Asking Better Questions</h2><p>Communication is not only about speaking; it also depends on how well we listen. <strong>Active listening</strong> means giving someone your full attention, trying to understand their perspective, and responding thoughtfully.</p><p>Key elements of active listening:</p><ul><li><strong>Presence</strong>: Put aside distractions when someone is talking (close extra tabs, silence notifications where possible).</li><li><strong>Paraphrasing</strong>: Briefly restate what you heard to confirm understanding (e.g. “So what I’m hearing is…”).</li><li><strong>Checking assumptions</strong>: Ask clarifying questions instead of filling gaps with guesses.</li><li><strong>Non-verbal signals</strong>: Use tone, eye contact (on video), and posture that show interest rather than impatience.</li></ul><p>Good questions are open and curiosity-driven. Instead of asking “You’re okay with this, right?”, try “What concerns or questions do you have about this plan?”. This encourages more honest input and leads to better decisions.</p>"
+          }
+        ]
+      },
+      {
+        "id": "m2_l3",
+        "title": "Working Effectively in Teams",
+        "durationEstimate": "30–35 minutes",
+        "source": "Internal",
+        "content": [
+          {
+            "type": "text",
+            "html": "<h2>Working Effectively in Teams</h2><p>Collaboration is more than splitting tasks. It involves aligning goals, negotiating priorities, and supporting each other under pressure.</p><p>Healthy teams often demonstrate:</p><ul><li><strong>Shared understanding</strong>: Everyone knows the goal, scope, and constraints of the work.</li><li><strong>Role clarity</strong>: People understand their responsibilities and how they depend on each other.</li><li><strong>Psychological safety</strong>: Team members feel safe to raise concerns, ask questions, or admit mistakes.</li><li><strong>Constructive conflict</strong>: Disagreements are about ideas, not personal attacks.</li></ul><p>You can contribute to better collaboration by:</p><ul><li>Highlighting risks early instead of waiting until the last moment.</li><li>Making your workload and progress visible to others.</li><li>Offering help when someone is blocked, even in small ways.</li><li>Assuming positive intent when messages sound abrupt or unclear.</li></ul><p>Small daily behaviors like these build trust over time and make teamwork smoother and more enjoyable.</p>"
+          }
+        ]
+      }
+    ]
+  }
+  

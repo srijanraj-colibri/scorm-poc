@@ -1,0 +1,29 @@
+{
+  "id": "cybersecurity-essentials-training-2025",
+  "title": "Cybersecurity Essentials Training 2025",
+  "description": "A practical, scenario-driven introduction to core cybersecurity concepts, common attacks, and everyday protection techniques for individuals and teams.",
+  "overview": "In this course you will learn what cybersecurity is, how modern attacks work, and which concrete habits dramatically reduce your risk. Through short lessons, diagrams and example scenarios, you will build a mental model of threats and the controls that defend against them.",
+  "level": "Beginner–Intermediate",
+  "estimatedDuration": "5–6 hours",
+  "targetAudience": "Knowledge workers, students, and non-security professionals who work with sensitive data or systems.",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Module 1: Cybersecurity Foundations",
+      "estimate_time": "1.5–2 hours",
+      "file": "modules/m1.json"
+    },
+    {
+      "id": "m2",
+      "title": "Module 2: Common Cyber Threats",
+      "estimate_time": "2–2.5 hours",
+      "file": "modules/m2.json"
+    },
+    {
+      "id": "m3",
+      "title": "Module 3: Security Best Practices & Safer Online Behavior",
+      "estimate_time": "1.5–2 hours",
+      "file": "modules/m3.json"
+    }
+  ]
+}

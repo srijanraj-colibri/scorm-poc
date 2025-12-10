@@ -1,0 +1,46 @@
+{
+    "id": "m3",
+    "title": "Module 3: Emotional Intelligence, Feedback & Growth",
+    "durationEstimate": "1.5 hours",
+    "overview": "This module helps learners understand their emotions at work, respond more constructively, and engage with feedback as a tool for growth.",
+    "source": "Internal",
+    "lessons": [
+      {
+        "id": "m3_l1",
+        "title": "Emotional Intelligence at Work",
+        "durationEstimate": "25–30 minutes",
+        "source": "Internal",
+        "content": [
+          {
+            "type": "text",
+            "html": "<h2>Emotional Intelligence at Work</h2><p><strong>Emotional intelligence (EQ)</strong> is the ability to recognize, understand, and manage your own emotions and the emotions of others. High EQ helps you stay effective under stress and maintain healthy relationships with colleagues.</p><p>Core components of emotional intelligence include:</p><ul><li><strong>Self-awareness</strong>: Noticing what you feel and how it affects your behavior.</li><li><strong>Self-regulation</strong>: Managing impulses so you respond intentionally instead of reacting automatically.</li><li><strong>Empathy</strong>: Understanding what others might be feeling, even if they do not say it directly.</li><li><strong>Social skills</strong>: Navigating conversations, conflicts, and collaborations in a balanced way.</li></ul><p>Improving EQ starts with small moments: pausing before replying to a frustrating message, naming what you feel (“I’m anxious about this deadline”), and considering how your tone may affect others.</p>"
+          }
+        ]
+      },
+      {
+        "id": "m3_l2",
+        "title": "Giving and Receiving Feedback",
+        "durationEstimate": "30–35 minutes",
+        "source": "Internal",
+        "content": [
+          {
+            "type": "text",
+            "html": "<h2>Giving and Receiving Feedback</h2><p>Feedback is one of the most powerful tools for growth, yet many people find it uncomfortable. Good feedback is specific, respectful, and focused on behavior rather than personality.</p><p>When <strong>giving feedback</strong>:</p><ul><li>Describe the concrete situation (when and where it happened).</li><li>Explain the behavior you observed, without exaggeration or labels.</li><li>Share the impact it had on you, the team, or the work.</li><li>Offer a constructive suggestion or ask how you can support change.</li></ul><p>For example: “In yesterday’s meeting, when you interrupted twice while I was explaining the issue, I felt rushed and it became harder to share the full context. Next time, could we let each person finish before responding?”</p><p>When <strong>receiving feedback</strong>:</p><ul><li>Listen fully before responding.</li><li>Ask clarifying questions to understand, not to argue.</li><li>Thank the person for being honest, even if you disagree with some points.</li><li>Decide what you want to adopt, and follow up if needed.</li></ul><p>Not all feedback is perfectly delivered, but almost all feedback contains some useful signal about how others experience us.</p>"
+          }
+        ]
+      },
+      {
+        "id": "m3_l3",
+        "title": "Building a Growth Mindset",
+        "durationEstimate": "25–30 minutes",
+        "source": "Internal",
+        "content": [
+          {
+            "type": "text",
+            "html": "<h2>Building a Growth Mindset</h2><p>A <strong>growth mindset</strong> is the belief that abilities can be developed through practice, effort, and learning, rather than being fixed traits. This mindset changes how we respond to mistakes, challenges, and feedback.</p><p>People with a growth mindset tend to:</p><ul><li>View mistakes as data, not as proof of failure.</li><li>Seek feedback instead of avoiding it.</li><li>Persist longer when tasks are difficult.</li><li>Compare themselves to their past performance more than to others.</li></ul><p>You can cultivate a growth mindset by adjusting your internal dialogue. For example:</p><ul><li>Replace “I’m just bad at presentations” with “I’m still learning how to present clearly.”</li><li>Replace “I failed” with “This attempt didn’t work; what can I change next time?”</li></ul><p>Soft skills improve gradually through repetition and reflection. Treat each conversation, meeting, or email as a chance to practice a slightly better version of how you want to show up at work.</p>"
+          }
+        ]
+      }
+    ]
+  }
+  

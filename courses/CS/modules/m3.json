@@ -1,0 +1,76 @@
+{
+  "id": "m3",
+  "title": "Module 3: Security Best Practices & Safer Online Behavior",
+  "durationEstimate": "1.5–2 hours",
+  "overview": "This module focuses on the practical habits that significantly reduce risk: good passwords, multi-factor authentication, device and software hygiene, safer browsing and how to report incidents.",
+  "source": "Internal",
+  "lessons": [
+    {
+      "id": "m3_l1",
+      "title": "Passwords and Multi-Factor Authentication (MFA)",
+      "durationEstimate": "30–35 minutes",
+      "source": "Internal",
+      "content": [
+        {
+          "type": "video",
+          "src": "videos/welcome.mp4",
+          "width": 720,
+          "height": 405,
+          "caption": "Why password reuse is dangerous and how MFA helps"
+        },
+        {
+          "type": "text",
+          "html": "<p><strong>Weak and reused passwords</strong> are still one of the most common root causes behind breaches. Attackers use leaked password databases to try your credentials on multiple services.</p><p>Good practice:</p><ul><li>Use a <strong>password manager</strong> to generate and store unique passwords.</li><li>Use <strong>long passphrases</strong> instead of short complex strings (e.g. <code>blue-river-bicycle-sunset</code>).</li><li>Never reuse passwords between personal and work accounts.</li></ul>"
+        },
+        {
+          "type": "text",
+          "html": "<p><strong>Multi-Factor Authentication (MFA)</strong> adds a second check on top of your password (code, app, hardware key). Even if a password is stolen, MFA can block many attacks, especially remote logins from unusual locations.</p>"
+        }
+      ]
+    },
+    {
+      "id": "m3_l2",
+      "title": "Securing Devices, Updates and Data",
+      "durationEstimate": "30–35 minutes",
+      "source": "Internal",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>Devices (laptops, phones, tablets) are often the first point of compromise. Key controls:</p><ul><li><strong>Lock screens</strong> – Use automatic screen lock and strong PIN/password.</li><li><strong>Updates & patches</strong> – Keep operating systems and apps up to date to close known vulnerabilities.</li><li><strong>Disk encryption</strong> – Ensures data is protected if a device is lost or stolen.</li><li><strong>Backups</strong> – Regular backups protect against accidental deletion and ransomware.</li></ul>"
+        },
+        {
+          "type": "image",
+          "src": "images/device-security-checklist.jpg",
+          "alt": "Checklist of basic device security practices",
+          "caption": "Basic device security checklist: lock screen, updates, encryption and backups."
+        },
+        {
+          "type": "text",
+          "html": "<p>When handling sensitive files:</p><ul><li>Avoid saving them to personal devices or personal cloud storage.</li><li>Only share them through approved channels (corporate email, secure file transfer).</li><li>Delete temporary local copies when they are no longer needed.</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "m3_l3",
+      "title": "Safer Browsing, Email Use and Incident Reporting",
+      "durationEstimate": "30–35 minutes",
+      "source": "Internal",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>Day-to-day habits while browsing and using email have a huge impact on risk.</p><ul><li>Verify URLs before entering credentials. Look for subtle misspellings or extra words in the domain.</li><li>Avoid downloading software from untrusted sites. Use official app stores or vendor pages.</li><li>Be suspicious of unexpected attachments, especially ZIP, EXE, or macro-enabled Office files.</li></ul>"
+        },
+        {
+          "type": "image",
+          "src": "images/safe-browsing-tip.jpg",
+          "alt": "Visual tips for safe browsing showing URL bar and security indicators",
+          "caption": "Always check the domain name and security indicators before logging in to important services."
+        },
+        {
+          "type": "text",
+          "html": "<p><strong>If something feels wrong, report it.</strong> Early reporting can dramatically reduce the impact of incidents.</p><ul><li>If you clicked a suspicious link or entered credentials into a fake site, contact your IT/Security team immediately.</li><li>Forward suspicious emails to the official security mailbox if your organization provides one.</li><li>Do not try to investigate deeply on your own – capturing logs and evidence is the job of the incident response team.</li></ul><p>Security is a shared responsibility. You do not need to be a security expert; you just need to recognize when to ask for help.</p>"
+        }
+      ]
+    }
+  ]
+}

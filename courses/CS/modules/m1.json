@@ -1,0 +1,78 @@
+{
+  "id": "m1",
+  "title": "Module 1: Cybersecurity Foundations",
+  "durationEstimate": "1.5–2 hours",
+  "overview": "This module introduces the core idea of cybersecurity, the CIA triad, and how digital assets can be attacked. Learners will understand why security matters and how it connects to their daily work.",
+  "source": "Internal",
+  "lessons": [
+    {
+      "id": "m1_l1",
+      "title": "What is Cybersecurity and Why It Matters",
+      "durationEstimate": "25–30 minutes",
+      "source": "Internal",
+      "content": [
+        {
+          "type": "video",
+          "src": "videos/welcome.mp4",
+          "width": 720,
+          "height": 405,
+          "caption": "Introduction: Why cybersecurity matters in modern organizations"
+        },
+        {
+          "type": "text",
+          "html": "<p><strong>Cybersecurity</strong> is the practice of protecting systems, networks, applications and data from digital attacks. These attacks can aim to steal data, disrupt services or gain unauthorized access to systems.</p><p>Good security is not just a technical issue. It depends on <strong>people, processes and technology</strong> working together. Every person in an organization influences its security posture through the way they use passwords, email, devices and data.</p><p>This lesson answers three key questions:</p><ul><li>What assets are we trying to protect?</li><li>Who might want to attack them?</li><li>What can go wrong if we ignore security?</li></ul>"
+        },
+        {
+          "type": "image",
+          "src": "images/cyber-landscape.jpg",
+          "alt": "High-level view of the cybersecurity landscape showing users, devices, networks, and attackers",
+          "caption": "Typical digital environment: users, devices, networks, cloud services and attackers trying to exploit weaknesses."
+        }
+      ]
+    },
+    {
+      "id": "m1_l2",
+      "title": "The CIA Triad: Confidentiality, Integrity, Availability",
+      "durationEstimate": "30–35 minutes",
+      "source": "Internal",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>The <strong>CIA triad</strong> is a simple way to think about security objectives:</p><ul><li><strong>Confidentiality</strong> – Only authorized people can access the data.</li><li><strong>Integrity</strong> – Data is accurate, complete and has not been tampered with.</li><li><strong>Availability</strong> – Systems and data are accessible when needed.</li></ul><p>Most attacks threaten one or more of these properties. For example, ransomware affects <em>availability</em>, data leaks affect <em>confidentiality</em>, and unauthorized changes affect <em>integrity</em>.</p>"
+        },
+        {
+          "type": "image",
+          "src": "images/cia-triad.png",
+          "alt": "Diagram of the CIA triad: Confidentiality, Integrity, Availability",
+          "caption": "The CIA triad summarises the three fundamental goals of security controls."
+        },
+        {
+          "type": "text",
+          "html": "<p>Consider a simple example: an HR system containing salary data.</p><ul><li>If an attacker downloads the data, confidentiality is broken.</li><li>If someone changes a salary without authorization, integrity is broken.</li><li>If the system is down during payroll processing, availability is broken.</li></ul><p>Throughout this course, we will come back to the CIA triad to understand what each control actually protects.</p>"
+        }
+      ]
+    },
+    {
+      "id": "m1_l3",
+      "title": "Assets, Attackers and the Attack Surface",
+      "durationEstimate": "30–35 minutes",
+      "source": "Internal",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>To defend effectively, we need to understand <strong>what could be attacked</strong> and <strong>how</strong>. Three key concepts:</p><ol><li><strong>Assets</strong> – Things that have value: data (customer records, designs), systems (HR, finance), and services (websites, APIs).</li><li><strong>Threat actors</strong> – People or groups who might want to attack you (criminals, competitors, insiders, hobby attackers).</li><li><strong>Attack surface</strong> – All the ways an attacker could interact with your systems: login pages, email accounts, VPN, exposed APIs, misconfigured cloud buckets, etc.</li></ol>"
+        },
+        {
+          "type": "image",
+          "src": "images/attack-surface-diagram.jpg",
+          "alt": "Diagram illustrating different entry points of an organization's attack surface",
+          "caption": "Example attack surface: laptops, mobile devices, VPN, SaaS apps, public website and exposed APIs."
+        },
+        {
+          "type": "text",
+          "html": "<p>In later modules you will see how real attacks travel across this surface – from phishing emails to compromised endpoints and lateral movement inside a network.</p>"
+        }
+      ]
+    }
+  ]
+}

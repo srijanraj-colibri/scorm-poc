@@ -1,0 +1,80 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.db
+*.sqlite3
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Distribution / build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Bytecode cache
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# -------------------------
+# FastAPI / Uvicorn
+# -------------------------
+# Uvicorn reload artifacts
+*.pid
+
+# -------------------------
+# Project-specific folders
+# -------------------------
+
+# SCORM output directory
+app/generated_scorm/
+generated_scorm/
+
+# Temporary course extraction & build work
+app/build_work/
+build_work/
+
+# Player template build cache (if any)
+app/player_template/__pycache__/
+
+# Uploaded temp files
+uploads/
+*.zip
+
+# -------------------------
+# Logs
+# -------------------------
+logs/
+*.log
+
+# -------------------------
+# IDE / Editor
+# -------------------------
+
+# VS Code
+.vscode/
+.code-workspace
+
+# PyCharm
+.idea/
+
+# JetBrains caches
+.jetbrains/
+
+# -------------------------
+# OS specific junk
+# -------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+

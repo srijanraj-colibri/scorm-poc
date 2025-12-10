@@ -1,0 +1,67 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SCORM Course Player</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/player.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="app-header">
+        <div class="header-left">
+          <div class="course-title" id="course-title">Loading course...</div>
+          <div class="course-meta">
+            <span id="course-description"></span>
+          </div>
+        </div>
+        <div class="header-right">
+          <button id="theme-toggle" class="btn-secondary">🌙 Dark</button>
+          <button id="mark-complete" class="btn-primary">
+            Mark as Completed
+          </button>
+        </div>
+      </header>
+
+      <div class="app-main">
+        <!-- LEFT: modules & lessons -->
+        <aside class="sidebar">
+          <div class="sidebar-header">
+            <span class="sidebar-title">Modules</span>
+          </div>
+          <div id="modules-list" class="modules-list">
+            <!-- modules + lessons will be injected here -->
+          </div>
+        </aside>
+
+        <!-- RIGHT: lesson content -->
+        <main class="content-area">
+          <div id="lesson-header" class="lesson-header">
+            <div class="lesson-heading">
+              <h1 id="lesson-title">Select a module to begin</h1>
+              <p id="lesson-meta"></p>
+            </div>
+            <div class="lesson-controls">
+              <button id="prev-lesson" class="btn-ghost" disabled>
+                ◀ Prev
+              </button>
+              <button id="next-lesson" class="btn-ghost" disabled>
+                Next ▶
+              </button>
+            </div>
+          </div>
+          <div id="lesson-body" class="lesson-body">
+            <p class="placeholder">
+              Choose a module on the left to start the course.
+            </p>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <!-- SCORM API wrapper -->
+    <script src="scorm/scorm_api_wrapper.js"></script>
+    <!-- Player logic -->
+    <script src="js/player.js"></script>
+  </body>
+</html>
